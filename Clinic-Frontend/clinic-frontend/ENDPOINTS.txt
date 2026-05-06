@@ -1,0 +1,15 @@
+Roles endpoints:
+GET    /api/Roles/All
+GET    /api/Roles/{id}
+POST   /api/Roles
+DELETE /api/Roles/{id}
+
+UserRoles endpoints:
+GET    /api/UserRoles/All
+GET    /api/UserRoles/User/{userId}
+POST   /api/UserRoles/Add Role To User
+DELETE /api/UserRoles/Delete?userId={userId}&roleId={roleId}
+
+Notes:
+- Roles backend does not include PUT, so frontend supports Create / Read / Delete only.
+- UserRoles backend does not include PUT, so Edit is implemented as Delete old assignment + Add new assignment.
